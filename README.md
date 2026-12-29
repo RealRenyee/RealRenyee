@@ -41,10 +41,6 @@
 </p>
 
 ---
-
-### 📊 GitHub Stats (Auto-Updated for `RealRenyee`)
-
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RealRenyee&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="RealRenyee's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RealRenyee&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Game" />
 </div>
